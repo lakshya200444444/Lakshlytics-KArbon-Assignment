@@ -1,0 +1,106 @@
+.auth-page-container {
+  min-height: 100vh;
+  min-width: 100vw;
+  background-image: linear-gradient(to right, #005490, #328bcb);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.auth-content {
+  width: 100%;
+  max-width: 500px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+  position: relative;
+}
+
+.back-link {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+}
+
+.back-button {
+  font-size: 0.9rem;
+  color: #3182ce;
+  text-decoration: none;
+}
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+.auth-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.auth-header p {
+  font-size: 1rem;
+  color: #718096;
+  margin-bottom: 24px;
+}
+
+.auth-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-button {
+  display: block;
+  text-align: center;
+  background-color: #dfecf9;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.auth-button:hover {
+  background-color: #2b6cb0;
+}
+
+.signin-button {
+  background-color: #3182ce;
+}
+
+.create-account-button {
+  background-color: #4fd1c5;
+}
+
+.create-account-button:hover {
+  background-color: #38b2ac;
+}
+
+@media (max-width: 480px) {
+  .auth-content {
+    padding: 30px 20px;
+  }
+
+  .auth-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .auth-button {
+    font-size: 0.95rem;
+    padding: 12px 18px;
+  }
+}
